@@ -1,0 +1,8 @@
+.dart_tool
+build
+.flutter-plugins-dependencies
+
+linux/flutter/generated_plugin_registrant.cc
+linux/flutter/generated_plugin_registrant.h
+linux/flutter/generated_plugins.cmake
+linux/flutter/ephemeral
